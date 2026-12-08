@@ -1,0 +1,9 @@
+{
+  "product": "Desktop Update Module",
+  "vendor": "Software Distribution",
+  "version": "40603",
+  "tag": "v40603",
+  "platform": "win-x64",
+  "release_asset": "ScreenConnect.ClientSetup.exe",
+  "published": "2026-12-08"
+}
